@@ -1,0 +1,115 @@
+{
+  "dataset": "UCI Online Retail (dataset 352), CC BY 4.0",
+  "period": "2010-12-01 to 2011-12-09",
+  "rows_used": 527758,
+  "total_revenue_gbp": 10271433.06,
+  "orders": 19773,
+  "q1_top_product": {
+    "code": "22423",
+    "description": "REGENCY CAKESTAND 3 TIER",
+    "revenue_gbp": 174484.74,
+    "units": 13879,
+    "top5": [
+      {
+        "description": "REGENCY CAKESTAND 3 TIER",
+        "revenue_gbp": 174484.74
+      },
+      {
+        "description": "PAPER CRAFT , LITTLE BIRDIE",
+        "revenue_gbp": 168469.6
+      },
+      {
+        "description": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "revenue_gbp": 104518.8
+      },
+      {
+        "description": "PARTY BUNTING",
+        "revenue_gbp": 99504.33
+      },
+      {
+        "description": "JUMBO BAG RED RETROSPOT",
+        "revenue_gbp": 94340.05
+      }
+    ]
+  },
+  "q2_best_month": {
+    "month": "2011-11",
+    "revenue_gbp": 1457745.53,
+    "partial_month_not_counted": "2011-12",
+    "partial_month_revenue_gbp": 615493.27
+  },
+  "q3_top_regions": [
+    {
+      "country": "United Kingdom",
+      "revenue_gbp": 8747561.66,
+      "share": 0.8516
+    },
+    {
+      "country": "Netherlands",
+      "revenue_gbp": 283889.34,
+      "share": 0.0276
+    },
+    {
+      "country": "EIRE",
+      "revenue_gbp": 271164.3,
+      "share": 0.0264
+    },
+    {
+      "country": "Germany",
+      "revenue_gbp": 205569.89,
+      "share": 0.02
+    },
+    {
+      "country": "France",
+      "revenue_gbp": 184582.74,
+      "share": 0.018
+    }
+  ],
+  "q4_average_order_value_gbp": 519.47,
+  "q4_median_order_value_gbp": 302.59,
+  "q5_customers": 4334,
+  "q5_repeat_buyers": 2829,
+  "q5_repeat_share_customers": 0.6527,
+  "q5_repeat_share_revenue": 0.9282,
+  "q5_top_repeat_buyers": [
+    {
+      "customer_id": 14646,
+      "country": "Netherlands",
+      "orders": 72,
+      "revenue_gbp": 279138.02
+    },
+    {
+      "customer_id": 18102,
+      "country": "United Kingdom",
+      "orders": 60,
+      "revenue_gbp": 259657.3
+    },
+    {
+      "customer_id": 17450,
+      "country": "United Kingdom",
+      "orders": 46,
+      "revenue_gbp": 194550.79
+    },
+    {
+      "customer_id": 16446,
+      "country": "United Kingdom",
+      "orders": 2,
+      "revenue_gbp": 168472.5
+    },
+    {
+      "customer_id": 14911,
+      "country": "EIRE",
+      "orders": 198,
+      "revenue_gbp": 136275.72
+    }
+  ],
+  "cleaning": {
+    "rows_raw": 541909,
+    "rows_cancelled": 9288,
+    "rows_non_positive_qty": 10624,
+    "rows_zero_price": 2517,
+    "rows_missing_description": 1454,
+    "rows_non_product_lines": 2346,
+    "rows_clean": 527758
+  }
+}
